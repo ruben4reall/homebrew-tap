@@ -12,6 +12,8 @@ cask "tiroir" do
     strategy :sparkle, &:short_version
   end
 
+  deprecate! date: "2026-12-12", because: "is now part of Col", replacement_cask: "col"
+
   auto_updates true
   depends_on macos: :tahoe
 
