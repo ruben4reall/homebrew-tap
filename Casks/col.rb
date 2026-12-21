@@ -1,6 +1,6 @@
 cask "col" do
-  version "3.5.0"
-  sha256 "5a756df6d16cf41cb8bcd6310c1b9d714f369489096d46b3a034ecf0ff722729"
+  version "3.6.0"
+  sha256 "ab38bbeca7353826e1f7b22f6d26dd2997260ec50c2bf06763e4b6b54831c259"
 
   url "https://github.com/ruben4reall/col/releases/download/v#{version}/Col-#{version}.dmg"
   name "Col"
